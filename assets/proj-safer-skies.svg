@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="212" viewBox="0 0 432 212" role="img" aria-label="Safer Skies">
+  <defs>
+    <linearGradient id="p8-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="52%" stop-color="#0b1326"/>
+      <stop offset="100%" stop-color="#0e172a"/>
+    </linearGradient>
+    <radialGradient id="p8-sky" cx="14%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="p8-indigo" cx="88%" cy="18%" r="62%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p8-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <clipPath id="p8-clip">
+      <rect x="0.6" y="0.6" width="430.8" height="210.8" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#p8-clip)">
+    <rect width="432" height="212" fill="url(#p8-bg)"/>
+    <rect width="432" height="212" fill="url(#p8-sky)"/>
+    <rect width="432" height="212" fill="url(#p8-indigo)"/>
+    <!-- Top accent bar -->
+    <rect x="0" y="0" width="432" height="4" fill="url(#p8-bar)"/>
+
+    <!-- Title & slug -->
+    <text x="20" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#7dd3fc">Safer Skies</text>
+    <text x="20" y="57" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" fill="#94a3b8">NASA Space Apps 2025 BD</text>
+
+    <!-- Status badge -->
+    <rect x="308" y="22" width="104" height="24" rx="12" fill="#0d2340" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="360.0" y="38" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#38bdf8">1ST RUNNER-UP</text>
+
+    <!-- Description -->
+    <text x="20" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#cbd5e1">AI environmental forecasting platform integrating</text>
+    <text x="20" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#cbd5e1">satellite &amp; weather data with ML models. Global</text>
+    <text x="20" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#cbd5e1">Nominee.</text>
+
+    <!-- Stack chips -->
+    <rect x="20" y="144" width="51" height="22" rx="6" fill="#1b2247" stroke="#6366f1" stroke-opacity="0.32" stroke-width="0.9"/>
+    <text x="45.5" y="158.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a5b4fc">React</text>
+    <rect x="78" y="144" width="57" height="22" rx="6" fill="#1b2247" stroke="#6366f1" stroke-opacity="0.32" stroke-width="0.9"/>
+    <text x="106.5" y="158.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a5b4fc">Python</text>
+    <rect x="142" y="144" width="34" height="22" rx="6" fill="#1b2247" stroke="#6366f1" stroke-opacity="0.32" stroke-width="0.9"/>
+    <text x="159.0" y="158.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a5b4fc">ML</text>
+    <rect x="183" y="144" width="48" height="22" rx="6" fill="#1b2247" stroke="#6366f1" stroke-opacity="0.32" stroke-width="0.9"/>
+    <text x="207.0" y="158.8" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#a5b4fc">D3.js</text>
+
+    <!-- Bottom divider & metadata -->
+    <line x1="20" y1="176" x2="412" y2="176" stroke="#3b4d8a" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="25" cy="194" r="4.5" fill="#3776ab"/>
+    <text x="36" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#cbd5e1">Python</text>
+    <text x="412" y="198" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#38bdf8">View Project ↗</text>
+  </g>
+  <rect x="0.6" y="0.6" width="430.8" height="210.8" rx="16" fill="none" stroke="#3b4d8a" stroke-opacity="0.78" stroke-width="1.2"/>
+</svg>

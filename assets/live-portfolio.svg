@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="32" viewBox="0 0 115 32" role="img" aria-label="Portfolio">
+  <defs>
+    <linearGradient id="pill-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d19"/>
+      <stop offset="100%" stop-color="#0e172a"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.7" y="0.7" width="113.6" height="30.6" rx="16" fill="url(#pill-bg)" stroke="#3b4d8a" stroke-opacity="0.85" stroke-width="1.2"/>
+  <circle cx="18" cy="16.0" r="4.2" fill="#34d399"/>
+  <text x="32" y="20.2" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#f1f5f9">Portfolio<tspan fill="#38bdf8"> ↗</tspan></text>
+</svg>
