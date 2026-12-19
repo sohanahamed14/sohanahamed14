@@ -58,8 +58,8 @@
 ### GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sohanahamed14&show_icons=true&bg_color=135,070d19,0b1326,0e172a&border_color=3b4d8a&border_radius=14&title_color=7dd3fc&icon_color=38bdf8&text_color=e2e8f0" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohanahamed14&layout=compact&bg_color=135,070d19,0b1326,0e172a&border_color=3b4d8a&border_radius=14&title_color=7dd3fc&text_color=e2e8f0" width="49%" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sohanahamed14&show_icons=true&bg_color=135,070d19,0b1326,0e172a&border_color=3b4d8a&border_radius=14&title_color=7dd3fc&icon_color=38bdf8&text_color=e2e8f0" height="175" alt="GitHub Stats" />&nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohanahamed14&layout=compact&bg_color=135,070d19,0b1326,0e172a&border_color=3b4d8a&border_radius=14&title_color=7dd3fc&text_color=e2e8f0" height="175" alt="Top Languages" />
 </p>
 
 <p align="center">
