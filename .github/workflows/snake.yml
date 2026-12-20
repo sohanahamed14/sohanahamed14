@@ -1,4 +1,4 @@
-name: Generate Contribution Snake
+name: Update Profile Analytics & Snake
 
 on:
   schedule:
@@ -17,6 +17,9 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate github-contribution-grid-snake-dark.svg
         uses: Platane/snk/svg-only@v3
         with:
@@ -24,7 +27,13 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ef4444&color_dots=#162033,#123456,#1d4ed8,#38bdf8,#818cf8
 
-      - name: Push snake SVG to output branch
+      - name: Generate static github-analytics.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: sohanahamed14
+        run: python3 scripts/generate_analytics_svg.py dist/github-analytics.svg
+
+      - name: Push generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

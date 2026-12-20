@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="112" height="38" viewBox="0 0 112 38" role="img" aria-label="Portfolio">
-  <defs>
-    <linearGradient id="pill-bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#070d19"/>
-      <stop offset="100%" stop-color="#0e172a"/>
-    </linearGradient>
-  </defs>
-  <rect x="0.7" y="0.7" width="110.6" height="36.6" rx="19" fill="url(#pill-bg)" stroke="#3b4d8a" stroke-opacity="0.85" stroke-width="1.2"/>
-  <circle cx="18" cy="19.0" r="4.2" fill="#38bdf8"/>
-  <text x="32" y="23.7" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Portfolio</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="38" viewBox="0 0 112 38" role="img" aria-label="Portfolio"><defs><linearGradient id="pill-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#070d19"/><stop offset="100%" stop-color="#0e172a"/></linearGradient></defs><rect x="0.7" y="0.7" width="110.6" height="36.6" rx="19" fill="url(#pill-bg)" stroke="#3b4d8a" stroke-opacity="0.85" stroke-width="1.2"/><circle cx="18" cy="19.0" r="4.2" fill="#38bdf8"/><text x="32" y="23.7" text-anchor="start" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#f1f5f9">Portfolio</text></svg>

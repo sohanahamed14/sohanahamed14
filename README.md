@@ -45,12 +45,7 @@
 ### Tech Stack
 
 <p align="center">
-  <img src="assets/stack-languages.svg" width="49%" alt="Languages" />
-  <img src="assets/stack-frontend.svg" width="49%" alt="Frontend &amp; Mobile" />
-</p>
-<p align="center">
-  <img src="assets/stack-backend.svg" width="49%" alt="Backend, DB &amp; AI" />
-  <img src="assets/stack-platforms.svg" width="49%" alt="Platforms &amp; Tools" />
+  <img src="assets/tech-stack.svg" width="100%" alt="Tech Stack" />
 </p>
 
 ---
@@ -58,12 +53,7 @@
 ### GitHub Analytics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sohanahamed14&show_icons=true&bg_color=135,070d19,0b1326,0e172a&border_color=3b4d8a&border_radius=14&title_color=7dd3fc&icon_color=38bdf8&text_color=e2e8f0" height="175" alt="GitHub Stats" />&nbsp;
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohanahamed14&layout=compact&bg_color=135,070d19,0b1326,0e172a&border_color=3b4d8a&border_radius=14&title_color=7dd3fc&text_color=e2e8f0" height="175" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sohanahamed14&background=135,070d19,0b1326,0e172a&border=3b4d8a&border_radius=14&ring=38bdf8&fire=6366f1&currStreakNum=ffffff&sideNums=f8fafc&currStreakLabel=7dd3fc&sideLabels=94a3b8&dates=64748b&stroke=1e293b" width="68%" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/sohanahamed14/sohanahamed14/output/github-analytics.svg" width="100%" alt="GitHub Analytics" />
 </p>
 
 <p align="center">
