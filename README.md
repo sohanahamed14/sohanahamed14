@@ -7,7 +7,10 @@
   <a href="mailto:Sohanahamed12@icloud.com"><img src="assets/pill-email.svg" height="38" alt="Email" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/sohanahamed14/"><img src="assets/pill-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;
   <a href="https://www.youtube.com/@learnwithsohan14"><img src="assets/pill-youtube.svg" height="38" alt="YouTube" /></a>&nbsp;
-  <a href="https://www.facebook.com/sohanahammed014"><img src="assets/pill-facebook.svg" height="38" alt="Facebook" /></a>
+  <a href="https://www.facebook.com/sohanahammed014"><img src="assets/pill-facebook.svg" height="38" alt="Facebook" /></a>&nbsp;
+  <a href="https://www.instagram.com/sohanahammedbd/"><img src="assets/pill-instagram.svg" height="38" alt="Instagram" /></a>&nbsp;
+  <a href="https://www.threads.net/@sohanahammedbd"><img src="assets/pill-threads.svg" height="38" alt="Threads" /></a>&nbsp;
+  <a href="https://x.com/sohanahmmed014"><img src="assets/pill-x.svg" height="38" alt="X" /></a>
 </p>
 
 ---
