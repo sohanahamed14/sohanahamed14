@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sohanahammed14.vercel.app/"><img src="assets/pill-portfolio.svg" height="38" alt="Portfolio" /></a>&nbsp;
+  <a href="https://sohanahmed.co.uk/"><img src="assets/pill-portfolio.svg" height="38" alt="Portfolio" /></a>&nbsp;
   <a href="mailto:Sohanahamed12@icloud.com"><img src="assets/pill-email.svg" height="38" alt="Email" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/sohanahamed14/"><img src="assets/pill-linkedin.svg" height="38" alt="LinkedIn" /></a>&nbsp;
   <a href="https://www.youtube.com/@learnwithsohan14"><img src="assets/pill-youtube.svg" height="38" alt="YouTube" /></a>&nbsp;
@@ -31,7 +31,7 @@
 </p>
 <p align="center">
   <a href="https://github.com/sohanahamed14/Sohan-Tech"><img src="assets/proj-sohan-tech.svg" width="49%" alt="Sohan Tech Store" /></a>
-  <a href="https://sohanahammed14.vercel.app/#projects"><img src="assets/proj-safer-skies.svg" width="49%" alt="Safer Skies — NASA Space Apps 2025 BD 1st Runner-Up" /></a>
+  <a href="https://sohanahmed.co.uk/#projects"><img src="assets/proj-safer-skies.svg" width="49%" alt="Safer Skies — NASA Space Apps 2025 BD 1st Runner-Up" /></a>
 </p>
 
 <p align="center">
@@ -39,7 +39,7 @@
   <a href="https://sohan-note-ultra.vercel.app"><img src="assets/live-note-ultra.svg" height="32" alt="Note Ultra Live" /></a>&nbsp;
   <a href="https://tools-hub014.pages.dev"><img src="assets/live-tools-hub.svg" height="32" alt="Tools-Hub Live" /></a>&nbsp;
   <a href="https://digital-notepad.pages.dev/"><img src="assets/live-digital-notepad.svg" height="32" alt="Digital-Notepad Live" /></a>&nbsp;
-  <a href="https://sohanahammed14.vercel.app/"><img src="assets/live-portfolio.svg" height="32" alt="Portfolio Live" /></a>&nbsp;
+  <a href="https://sohanahmed.co.uk/"><img src="assets/live-portfolio.svg" height="32" alt="Portfolio Live" /></a>&nbsp;
   <a href="https://sohantech.vercel.app"><img src="assets/live-sohan-tech.svg" height="32" alt="Sohan Tech Live" /></a>
 </p>
 
